@@ -1,0 +1,26 @@
+
+# Virtual Environment
+.venv/
+venv/
+env/
+
+# Environment Variables
+.env
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# Chroma Database
+chroma_db/
+
+# Temporary Files
+*.tmp
+*.log
+
+# IDE
+.vscode/
+
+# OS Files
+.DS_Store
+Thumbs.db
